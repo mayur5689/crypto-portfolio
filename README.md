@@ -1,20 +1,35 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Crypto portfolio
 
-# Run and deploy your AI Studio app
+A one-page marketing site for a crypto trading product. The package name is `stellar-crypto-exchange`. The hero says "Trade crypto with confidence" and the page walks through a product dashboard, features, portfolio, security, and a closing call to action.
 
-This contains everything you need to run your app locally.
+This is a front-end page. It does not call an exchange API.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1Zn4RBChoAiGIqMjlUvSo-pymzdiXslWy
+## Features
 
-## Run Locally
+- Navbar and a motion-driven hero with a dashboard preview
+- Metrics strip
+- Features, portfolio, and security sections
+- FAQ and a final call to action
+- Footer
 
-**Prerequisites:**  Node.js
+## Stack
 
+- Next.js 14 (App Router) and React 18
+- TypeScript
+- Tailwind CSS 3
+- Framer Motion
+- Recharts
+- Lucide
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Getting started
+
+Use Node.js 20 or newer.
+
+```bash
+npm install
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000).
+
+No environment variables are required to run the page.
